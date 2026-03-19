@@ -1,0 +1,36 @@
+# 环境变量
+.env
+
+# 输出目录
+output/
+logs/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 生成的文件
+*.mp3
+*.mp4
+*.srt
+*.log
+
+# 素材（如需忽略）
+/Material_files/hamster/
+/Material_files/bgm.mp3
